@@ -1,0 +1,164 @@
+[
+  {
+    "id": "supino-inclinado-halteres",
+    "name": "Supino Inclinado com Halteres",
+    "muscleGroup": "Peito",
+    "difficulty": "Intermediário",
+    "equipment": "Banco inclinado e halteres",
+    "sets": "4 x 8-12",
+    "restSeconds": 90,
+    "shortDescription": "Foco na porção clavicular do peitoral com maior amplitude de movimento.",
+    "instructions": [
+      "Ajuste o banco entre 30° e 45° e mantenha os pés firmes no chão.",
+      "Retraia as escápulas e posicione os halteres na linha superior do peitoral.",
+      "Empurre os halteres para cima sem bater um no outro no topo.",
+      "Desça de forma controlada em 2 a 3 segundos até alongar levemente o peitoral."
+    ],
+    "tip": "Mantenha os cotovelos levemente fechados (cerca de 45° em relação ao tronco) para proteger os ombros.",
+    "featured": true
+  },
+  {
+    "id": "crucifixo-maquina",
+    "name": "Crucifixo na Máquina (Peck Deck)",
+    "muscleGroup": "Peito",
+    "difficulty": "Iniciante",
+    "equipment": "Máquina peck deck",
+    "sets": "3 x 12-15",
+    "restSeconds": 60,
+    "shortDescription": "Isolamento estável do peitoral com tensão contínua durante todo o arco.",
+    "instructions": [
+      "Regule o banco para que as manoplas fiquem alinhadas ao meio do peito.",
+      "Encoste bem as costas e a cabeça no apoio.",
+      "Aproxime os braços à frente mantendo os cotovelos suavemente flexionados.",
+      "Retorne devagar sem deixar as placas baterem no descanso."
+    ],
+    "tip": "Evite abrir os braços além da linha dos ombros para preservar a cápsula anterior.",
+    "featured": false
+  },
+  {
+    "id": "puxada-alta-frente",
+    "name": "Puxada Alta pela Frente",
+    "muscleGroup": "Costas",
+    "difficulty": "Iniciante",
+    "equipment": "Polia alta com barra reta",
+    "sets": "4 x 10-12",
+    "restSeconds": 75,
+    "shortDescription": "Desenvolve largura dorsal com trajetória guiada e fácil controle postural.",
+    "instructions": [
+      "Ajuste o apoio de coxas para estabilizar o corpo no assento.",
+      "Segure a barra um pouco além da largura dos ombros.",
+      "Puxe em direção à parte superior do peito levando os cotovelos para baixo.",
+      "Controle a subida até estender os braços sem perder o alinhamento."
+    ],
+    "tip": "Inicie o movimento deprimindo as escápulas antes de flexionar os cotovelos.",
+    "featured": true
+  },
+  {
+    "id": "remada-baixa-triangulo",
+    "name": "Remada Baixa com Triângulo",
+    "muscleGroup": "Costas",
+    "difficulty": "Intermediário",
+    "equipment": "Polia baixa e triângulo",
+    "sets": "4 x 10-12",
+    "restSeconds": 90,
+    "shortDescription": "Fortalece romboides e grande dorsal com foco em espessura das costas.",
+    "instructions": [
+      "Apoie os pés na plataforma com joelhos levemente dobrados.",
+      "Mantenha a coluna neutra e o abdômen firme.",
+      "Puxe o triângulo em direção ao umbigo aproximando as escápulas.",
+      "Estenda os braços devagar mantendo o tronco estável."
+    ],
+    "tip": "Não jogue o tronco para trás para gerar impulso no final da repetição.",
+    "featured": false
+  },
+  {
+    "id": "elevacao-lateral-polia",
+    "name": "Elevação Lateral na Polia",
+    "muscleGroup": "Ombros",
+    "difficulty": "Iniciante",
+    "equipment": "Polia baixa unilateral",
+    "sets": "4 x 12-15",
+    "restSeconds": 60,
+    "shortDescription": "Trabalha o deltoide lateral com tensão constante desde o início do movimento.",
+    "instructions": [
+      "Posicione a polia na altura mais baixa e fique de lado para a máquina.",
+      "Segure a alça com a mão externa mantendo o tronco ereto.",
+      "Eleve o braço lateralmente até a altura do ombro.",
+      "Desça lentamente resistindo à tração do cabo."
+    ],
+    "tip": "Pense em empurrar a mão para longe do corpo, não apenas para cima.",
+    "featured": false
+  },
+  {
+    "id": "rosca-inclinada-45",
+    "name": "Rosca Inclinada 45°",
+    "muscleGroup": "Bíceps",
+    "difficulty": "Intermediário",
+    "equipment": "Banco 45° e halteres",
+    "sets": "3 x 10-12",
+    "restSeconds": 60,
+    "shortDescription": "Alongamento acentuado da cabeça longa do bíceps em banco inclinado.",
+    "instructions": [
+      "Incline o banco em 45° e apoie cabeça e costas.",
+      "Deixe os braços penderem ao lado do tronco com as palmas voltadas para frente.",
+      "Flexione os cotovelos sem trazê-los para frente.",
+      "Retorne até quase estender totalmente o cotovelo."
+    ],
+    "tip": "Reduza um pouco a carga em relação à rosca em pé para manter o cotovelo fixo.",
+    "featured": false
+  },
+  {
+    "id": "triceps-corda-polia",
+    "name": "Tríceps Corda na Polia",
+    "muscleGroup": "Tríceps",
+    "difficulty": "Iniciante",
+    "equipment": "Polia alta com corda",
+    "sets": "3 x 12-15",
+    "restSeconds": 60,
+    "shortDescription": "Extensão de cotovelo com pico de contração ao afastar as pontas da corda.",
+    "instructions": [
+      "Segure a corda com pegada neutra e posicione os cotovelos junto ao tronco.",
+      "Incline levemente o tronco à frente para estabilidade.",
+      "Estenda totalmente os cotovelos abrindo as pontas da corda no final.",
+      "Suba de forma controlada até cerca de 90°."
+    ],
+    "tip": "Evite deixar os ombros subirem ou balançar os cotovelos para frente.",
+    "featured": false
+  },
+  {
+    "id": "leg-press-45",
+    "name": "Leg Press 45°",
+    "muscleGroup": "Pernas",
+    "difficulty": "Iniciante",
+    "equipment": "Máquina leg press 45°",
+    "sets": "4 x 10-12",
+    "restSeconds": 120,
+    "shortDescription": "Exercício multiarticular para quadríceps e glúteos com apoio lombar.",
+    "instructions": [
+      "Apoie os pés na largura dos ombros no centro da plataforma.",
+      "Destrave a máquina e mantenha o quadril firme no assento.",
+      "Desça flexionando os joelhos até cerca de 90° sem descolar a lombar.",
+      "Empurre a plataforma sem travar completamente os joelhos no topo."
+    ],
+    "tip": "Ajuste o encosto para evitar que o quadril gire para dentro no ponto mais baixo.",
+    "featured": true
+  },
+  {
+    "id": "agachamento-smith",
+    "name": "Agachamento no Smith",
+    "muscleGroup": "Pernas",
+    "difficulty": "Intermediário",
+    "equipment": "Máquina Smith",
+    "sets": "4 x 8-10",
+    "restSeconds": 120,
+    "shortDescription": "Padrão de agachamento em trilho fixo, ideal para focar em quadríceps.",
+    "instructions": [
+      "Posicione a barra sobre o trapézio superior e mantenha o abdômen contraído.",
+      "Dê um pequeno passo à frente se quiser maior ênfase em quadríceps.",
+      "Desça controladamente mantendo joelhos alinhados com a ponta dos pés.",
+      "Suba empurrando o chão com toda a planta do pé."
+    ],
+    "tip": "Confira sempre as travas de segurança antes de iniciar a série.",
+    "featured": false
+  }
+]
